@@ -4,9 +4,9 @@
   "description": "Manage information for songs",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node init && node server.js",
     "server": "nodemon server.js",
-    "build": "npm install"
+    "build": "node init && npm install"
   },
   "repository": {
     "type": "git",

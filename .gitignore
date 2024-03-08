@@ -6,10 +6,8 @@ build/
 dist/
 
 # Environment variables
-.env
 
 # IDE files
-.vscode/
 .idea/
 
 # Logs
@@ -30,3 +28,4 @@ coverage/
 # Miscellaneous
 .DS_Store
 Thumbs.db
+config.bat
